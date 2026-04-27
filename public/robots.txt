@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://www.dynamic-api-generator.me
+
+# Sitemaps
+Sitemap: https://www.dynamic-api-generator.me/sitemap.xml

@@ -1,0 +1,39 @@
+{
+  "table": {
+    "stt": "No.",
+    "noData": "No data",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page",
+    "of": "of"
+  },
+  "welcome": "Welcome",
+  "logout": "Logout",
+  "save": "Save",
+  "create": "Create",
+  "cancel": "Cancel",
+  "edit": "Edit",
+  "delete": "Delete",
+  "search": "Search",
+  "loading": "Loading...",
+  "error": "Error",
+  "success": "Success",
+  "validationErrors": "Validation Errors",
+  "requiredFields": "Required fields missing",
+  "required": "Required",
+  "errors": {
+    "forbidden": {
+      "title": "403",
+      "subtitle": "Access Forbidden",
+      "message": "Sorry, you don't have permission to access this page. Please contact your administrator if you believe this is a mistake."
+    },
+    "notFound": {
+      "title": "404",
+      "subtitle": "Page Not Found",
+      "message": "Oops! The page you are looking for does not exist. It might have been moved or deleted."
+    },
+    "goBack": "Go Back",
+    "goHome": "Go Home"
+  },
+  "copyright": "© {year} DAPI Generator. All rights reserved."
+}

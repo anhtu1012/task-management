@@ -1,0 +1,109 @@
+/* ReactQuill Dark Mode Styles */
+.dark .ql-toolbar {
+  background: hsl(var(--card)) !important;
+  border-color: hsl(var(--border)) !important;
+}
+
+.dark .ql-container {
+  background: hsl(var(--card)) !important;
+  border-color: hsl(var(--border)) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+.dark .ql-editor {
+  color: hsl(var(--foreground)) !important;
+}
+
+.dark .ql-editor.ql-blank::before {
+  color: hsl(var(--muted-foreground)) !important;
+}
+
+.dark .ql-stroke {
+  stroke: hsl(var(--foreground)) !important;
+}
+
+.dark .ql-fill {
+  fill: hsl(var(--foreground)) !important;
+}
+
+.dark .ql-picker-label {
+  color: hsl(var(--foreground)) !important;
+}
+
+.dark .ql-picker-options {
+  background: hsl(var(--popover)) !important;
+  border-color: hsl(var(--border)) !important;
+}
+
+.dark .ql-picker-item {
+  color: hsl(var(--foreground)) !important;
+}
+
+.dark .ql-picker-item:hover {
+  background: hsl(var(--accent)) !important;
+}
+
+.dark .ql-toolbar button:hover,
+.dark .ql-toolbar button:focus,
+.dark .ql-toolbar button.ql-active {
+  background: hsl(var(--accent)) !important;
+}
+
+.dark .ql-toolbar .ql-stroke {
+  stroke: hsl(var(--foreground)) !important;
+}
+
+.dark .ql-toolbar .ql-fill {
+  fill: hsl(var(--foreground)) !important;
+}
+
+/* Image Resize Module Styles */
+.ql-editor img {
+  cursor: pointer;
+  max-width: 100%;
+  height: auto;
+  resize: both;
+  overflow: auto;
+  display: inline-block;
+}
+
+.ql-editor img:hover {
+  outline: 2px solid hsl(var(--primary));
+  outline-offset: 2px;
+}
+
+.ql-editor img:active {
+  outline: 3px solid hsl(var(--primary));
+  outline-offset: 2px;
+}
+
+/* Make images resizable with native browser resize */
+.ql-editor img[style*="width"] {
+  resize: both;
+  overflow: auto;
+}
+
+/* Display size tooltip */
+.image-resize-display-size {
+  position: absolute;
+  padding: 4px 8px;
+  background: hsl(var(--popover));
+  border: 1px solid hsl(var(--border));
+  border-radius: 4px;
+  font-size: 12px;
+  color: hsl(var(--foreground));
+  pointer-events: none;
+  z-index: 11;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Dark mode specific */
+.dark .ql-editor img:hover {
+  outline-color: hsl(var(--primary));
+}
+
+.dark .image-resize-display-size {
+  background: hsl(var(--popover));
+  border-color: hsl(var(--border));
+  color: hsl(var(--foreground));
+}

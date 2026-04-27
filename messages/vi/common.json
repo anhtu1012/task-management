@@ -1,0 +1,39 @@
+{
+  "table": {
+    "stt": "STT",
+    "noData": "Không có dữ liệu",
+    "previous": "Trước",
+    "next": "Tiếp",
+    "page": "Trang",
+    "of": "/"
+  },
+  "welcome": "Xin chào",
+  "logout": "Đăng xuất",
+  "save": "Lưu",
+  "create": "Tạo",
+  "cancel": "Hủy",
+  "edit": "Chỉnh sửa",
+  "delete": "Xóa",
+  "search": "Tìm kiếm",
+  "loading": "Đang tải...",
+  "error": "Lỗi",
+  "success": "Thành công",
+  "validationErrors": "Lỗi xác thực",
+  "requiredFields": "Thiếu các trường bắt buộc",
+  "required": "Bắt buộc",
+  "errors": {
+    "forbidden": {
+      "title": "403",
+      "subtitle": "Truy cập bị từ chối",
+      "message": "Xin lỗi, bạn không có quyền truy cập trang này. Vui lòng liên hệ quản trị viên nếu bạn cho rằng đây là một sự nhầm lẫn."
+    },
+    "notFound": {
+      "title": "404",
+      "subtitle": "Trang không tìm thấy",
+      "message": "Rất tiếc! Trang bạn đang tìm kiếm không tồn tại. Nó có thể đã bị di chuyển hoặc xóa."
+    },
+    "goBack": "Quay lại",
+    "goHome": "Trang chủ"
+  },
+  "copyright": "© {year} DAPI Generator. Đã đăng ký bản quyền."
+}
